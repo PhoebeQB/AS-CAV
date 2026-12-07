@@ -1,0 +1,43 @@
+{
+  "name": "CO/Pt(111)",
+  "start": "operators",
+  "temperature_K": 273,
+  "history": "Separate classical near-atop environments for the two radial Hamiltonians; 2.544 ps per potential.",
+  "operators": {
+    "representation": "radial",
+    "file": "operators.npz",
+    "variants": [
+      "original",
+      "corrected"
+    ],
+    "kick": 0.001
+  },
+  "traces": [
+    {
+      "file": "../../article/co/response-2544fs.csv",
+      "time": "time_fs",
+      "columns": {
+        "original": "original",
+        "corrected": "corrected"
+      }
+    }
+  ],
+  "spectrum": {
+    "observable": "sfg",
+    "channels": [
+      "original",
+      "corrected"
+    ],
+    "wavenumbers_cm1": [
+      1700,
+      2350,
+      0.5
+    ],
+    "bands_cm1": {
+      "stretch": [
+        1850,
+        2240
+      ]
+    }
+  }
+}

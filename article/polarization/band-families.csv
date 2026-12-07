@@ -1,0 +1,6 @@
+family,lower_cm1,upper_cm1,evidence,reference_roots,reference_gaps_cm1,source
+umbrella,1100,1230,The u3 umbrella probe selects root 1. Both ppp and ssp peak at 1171.0 cm^-1.,1,1168.5649,reference-transition-probes.csv
+bend,1300,1500,The two E-bend probes select roots 2 and 3. The sps and pss maxima in this range support a bending-band assignment at the level of a group.,2|3,1394.1003|1414.1546,reference-transition-probes.csv
+bend2,2730,2840,The three E-bend coordinate products select a two-quantum manifold. Its tracked members span 2775.97 to 2822.34 cm^-1 at five thermal frames. The 10 ps projected infrared overtone lies at 2772.76 cm^-1.,7|8|9,2773.4664|2792.4807|2817.2687,reference-transition-probes.csv
+stretch,2860,2920,The u0 symmetric-stretch probe selects root 10. The corresponding tracked state spans 2893.00 to 2906.08 cm^-1 at five thermal frames. The ppp and ssp maxima agree with the projected infrared stretch to within 1 cm^-1.,10,2904.6736,reference-transition-probes.csv
+stretch_envelope,2920,3130,The paired E-stretch probes select roots 11 and 12. The sps and pss envelopes each contain several maxima. Their highest changes from 3050.75 at 8 ps to 3011.75 cm^-1 at 10 ps. Individual dynamic lines are unresolved.,11|12,2999.6447|3007.1524,reference-transition-probes.csv

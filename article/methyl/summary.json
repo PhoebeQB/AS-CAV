@@ -1,0 +1,10 @@
+{
+  "window": 10000,
+  "dimensions": [
+    191
+  ],
+  "same_Gibbs_preparation_columns": [
+    "W191_original_gibbs_linear",
+    "W191_corrected_gibbs_linear"
+  ]
+}

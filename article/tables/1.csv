@@ -1,0 +1,7 @@
+Method,C–O stretch ($\mathrm{cm}^{-1}$),Symmetric C–H stretch ($\mathrm{cm}^{-1}$)
+PBE harmonic,2031.12,2964.61
+PBE anharmonic,2013.54,2828.44
+Harmonic with gas-phase scaling,2084.23,2922.82
+Bandwise gas-phase shift,2092.05,2898.45
+Gas-phase potential replacement,2082.65,2898.85
+Experimental resonance,2083.50,2883.06

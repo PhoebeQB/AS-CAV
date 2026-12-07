@@ -1,0 +1,7 @@
+Setting,Stretch ($\mathrm{cm}^{-1}$),Overtone ($\mathrm{cm}^{-1}$),Spacing ($\mathrm{cm}^{-1}$),Summed strength (unitless)
+Reference,2898.85,2764.06,134.78,0.10547
+11 gas quadrature nodes,2899.03,2764.05,134.98,0.10508
+8 functions per stretch,2899.38,2764.09,135.28,0.10488
+9 umbrella functions,2898.82,2764.05,134.77,0.10563
+9 functions per asymmetric bend,2898.63,2762.47,136.16,0.10256
+Higher-order kinetic quadrature,2898.85,2764.06,134.78,0.10547

@@ -1,0 +1,85 @@
+{
+  "name": "CH3/Pt(111)",
+  "start": "operators",
+  "temperature_K": 200,
+  "history": "Two archived weak-pulse branches of one preparation on the original interface potential; both Hamiltonians replay the same 10 ps paths with separate Gibbs states.",
+  "operators": {
+    "representation": "split",
+    "hamiltonian": "hamiltonian.npz",
+    "potential_basis": [
+      "potential-basis-1.npz",
+      "potential-basis-2.npz",
+      "potential-basis-3.npz",
+      "potential-basis-4.npz"
+    ],
+    "optics": "../../article/optics/optical-coefficients-W191.npz",
+    "histories": "history.npz",
+    "dt_fs": 1,
+    "variants": {
+      "original": 0,
+      "corrected": 1
+    }
+  },
+  "traces": [
+    {
+      "file": "../../article/methyl/response-10000fs.csv",
+      "time": "time_fs",
+      "columns": {
+        "original": "W191_original_gibbs_linear",
+        "corrected": "W191_corrected_gibbs_linear"
+      }
+    },
+    {
+      "file": "../../article/polarization/signed-tensor-response.csv",
+      "time": "time_fs",
+      "columns": {
+        "corrected_xxz": "az_xxz",
+        "corrected_xzx": "az_xzx",
+        "corrected_zxx": "az_zxx",
+        "corrected_zzz": "az_zzz"
+      }
+    }
+  ],
+  "spectrum": {
+    "observable": "infrared",
+    "channels": [
+      "original",
+      "corrected"
+    ],
+    "wavenumbers_cm1": [
+      2250,
+      3300,
+      0.1
+    ],
+    "fwhm_cm1": 4,
+    "bands_cm1": {
+      "stretch": [
+        2800,
+        2960
+      ],
+      "overtone": [
+        2600,
+        2800
+      ]
+    },
+    "spacing": [
+      "stretch",
+      "overtone"
+    ]
+  },
+  "polarizations": {
+    "channels": [
+      "ppp",
+      "ssp",
+      "sps",
+      "pss"
+    ],
+    "components": [
+      "corrected_xxz",
+      "corrected_xzx",
+      "corrected_zxx",
+      "corrected_zzz"
+    ],
+    "projection": "projection.npz"
+  }
+}

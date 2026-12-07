@@ -1,0 +1,10 @@
+Environment,Method,Stretch ($\mathrm{cm}^{-1}$),Overtone ($\mathrm{cm}^{-1}$),Spacing ($\mathrm{cm}^{-1}$)
+Fixed,Original,2828.44,2659.58,168.86
+Fixed,Add $\mathrm{A}_1^{\prime}$,2898.48,2770.11,128.37
+Fixed,Add $\mathrm{E}^{\prime}$,2898.48,2775.63,122.84
+Fixed,Replace potential,2898.85,2764.06,134.78
+10 ps,Original,2828.71,2666.26,162.45
+10 ps,Add $\mathrm{A}_1^{\prime}$,2898.74,2776.79,121.96
+10 ps,Add $\mathrm{E}^{\prime}$,2898.74,2782.31,116.43
+10 ps,Replace potential,2900.23,2772.76,127.46
+"RAIRS, 150 K",Measured,2883,2755,128

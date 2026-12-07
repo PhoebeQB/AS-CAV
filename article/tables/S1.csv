@@ -1,0 +1,6 @@
+Treatment,Gas ($\mathrm{cm}^{-1}$),Pt(111) ($\mathrm{cm}^{-1}$),Adsorption shift ($\mathrm{cm}^{-1}$)
+Local harmonic curvature,2088.42,2031.12,−57.31
+"Morse, all 13 points",2078.11,2048.63,−29.47
+"Morse, central 9 points",2065.82,2015.98,−49.85
+Fundamental from the DFT potential energy curve,2064.53,2013.54,−50.99
+Experiment,2143.271,2083.5,−59.8
