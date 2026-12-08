@@ -1,4 +1,4 @@
-# Apply PRVS-Ads to another adsorbate
+# Apply AS-CAV to another adsorbate
 
 ## 1. Assemble a matched molecular and interface Hamiltonian
 

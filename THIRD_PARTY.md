@@ -1,6 +1,6 @@
 # Scientific inputs and reuse terms
 
-| Material | Source and terms | Use in PRVS-Ads |
+| Material | Source and terms | Use in AS-CAV |
 |---|---|---|
 | CH₃ reference potential | A. Y. Adam, A. Yachmenev, S. N. Yurchenko and P. Jensen, [Zenodo dataset, version 1 (2019)](https://doi.org/10.5281/zenodo.2607733), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See also the [PES-1 study](https://doi.org/10.1021/acs.jpca.9b02919). | The example distributes our computed gas-potential difference in a vibrational basis. For independent evaluation, obtain `ch3_pes_f90.txt` and `ch3_pes_inp.txt` from the authors' deposit and place them in `reference/adam/`. Our adapter uses the PES-1 reference bond length of 1.07736927 Å and a Morse parameter of 2.4 Å⁻¹ in memory. The upstream files are supplied by Zenodo. |
 | CO reference potential and electric dipole | Jacek Koput, [article](https://doi.org/10.1021/acs.jctc.4c01082), © 2024 the author, published by ACS under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Supporting Information, Tables S1 and S5](https://doi.org/10.1021/acs.jctc.4c01082.s001). | We interpolated the electronic potential and dipole, aligned the molecular energies at the reference bond length, and projected onto our surface vibrational states. The dynamic example supplies the resulting Hamiltonians and optical matrices. For a fresh bond scan, obtain the original supporting table from ACS and follow the [CO instructions](examples/co-pt/README.md). |

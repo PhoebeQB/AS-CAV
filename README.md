@@ -1,6 +1,6 @@
-# PRVS-Ads
+# AS-CAV
 
-**Polarization-resolved vibrational spectra of adsorbates.** This repository accompanies *Molecular model for polarization-resolved vibrational spectra of small adsorbates on metals*. It implements gas-to-interface potential transfer, vibrational quantum propagation and optical projection. Two worked examples reproduce the original- and transferred-potential band positions on Pt(111).
+This repository accompanies *Ab initio spectroscopy of anharmonically coupled adsorbate vibrations* (AS-CAV). It implements gas-to-interface potential transfer, vibrational quantum propagation and optical projection. Two worked examples reproduce the original- and transferred-potential band positions on Pt(111).
 
 ## Run the examples
 
